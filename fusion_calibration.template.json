@@ -1,0 +1,13 @@
+{
+  "width": 960,
+  "height": 720,
+  "beam_rect": [0.4, 0.4, 0.6, 0.6],
+  "range_error_cm": null,
+  "front_extent_cm": null,
+  "max_speed_cm_s": null,
+  "stopping_distance_cm": null,
+  "transport_latency_s": null,
+  "telemetry_scale_cm_s": null,
+  "evidence": "",
+  "verified": false
+}
