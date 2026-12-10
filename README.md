@@ -1,4 +1,18 @@
-# Firedrone
+# Firedrone-SI프론티어
+
+SI프론티어 프로젝트의 기준 버전은 Firedrone의 premain 4.4입니다. 원본 커밋과 모델 정보는 [기준 버전 기록](docs/BASELINE.md), 파일 배치는 [저장소 구성](docs/REPOSITORY.md)을 참고하세요.
+
+분리 시 기존 테스트 결과는 **567 passed, 19 failed**입니다. 실패 항목이 있는 기준 버전이며, 상세 범위는 [검증 기록](docs/VALIDATION.md)에 남겼습니다.
+
+## 설치
+
+```powershell
+git lfs install
+git lfs checkout
+python -m pip install -r requirements.txt
+```
+
+새로 clone한 환경에서 Depth 모델이 포인터로만 남았다면 `git lfs pull`로 원본을 받으세요. Python 패키지 버전은 원본을 유지했으며, 별도 가상환경 사용을 권장합니다.
 
 복도에서 열린 문을 찾아 교실에 진입하고, 사람을 탐색해 `EXIT`를 표시한 뒤 기록한 경로와 출구 정렬을 이용해 이륙 지점으로 돌아오는 드론 임무 코드입니다. 진입·복귀 위치는 명령과 텔레메트리로 추정하며, 실제 문 통과나 장애물 없는 공간을 보증하지 않습니다.
 

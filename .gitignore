@@ -234,3 +234,11 @@ __marimo__/
 /models/depth_anything_v2_small/.cache/
 /models/depth_anything_v2_small/README.md
 /models/depth_anything_v2_small/.gitattributes
+
+# SI Frontier local field records and editor settings
+/flight_logs/
+/test_reports/
+/evidence_bundles/
+/fusion_calibration.json
+/.vscode/
+*.zip
