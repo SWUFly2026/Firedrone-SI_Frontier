@@ -30,4 +30,6 @@
 
 ## 원격 저장소
 
-이 기록 작성 시점에는 로컬 저장소만 생성됐습니다. 연결된 GitHub 도구는 새 저장소 생성 기능을 제공하지 않으며 로컬 GitHub CLI 인증도 없습니다. 새 GitHub 저장소 생성과 코드·LFS 업로드는 완료하지 않았습니다.
+원격 저장소: https://github.com/SWUFly2026/Firedrone-SI_Frontier
+
+사용자가 만든 공개 저장소에 공개 업로드 승인을 받고 `main`과 `baseline/premain4.4` 태그를 업로드했습니다. Depth 모델 LFS 객체 1개(99 MB)도 업로드 완료했습니다. 문서·파일 관리 변경은 별도 `chore/repository-cleanup` 브랜치로 관리합니다.
